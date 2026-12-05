@@ -44,85 +44,41 @@ I'm a 3rd-year **Computer & Systems Engineering** student at **Al-Azhar Universi
 
 ## 🛠️ Tech Stack
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=dart,kotlin,java,cpp" />
-
-**Mobile & Native**
-
-<img src="https://skillicons.dev/icons?i=flutter,android,androidstudio" />
-
-**Backend & Services**
-
-<img src="https://skillicons.dev/icons?i=firebase" />
-
-**Version control & tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,bitbucket,vscode,postman" />
-
-<br/>
-
-**Architecture & patterns**
-
-<img src="https://img.shields.io/badge/CLEAN_ARCHITECTURE-2E7D32?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MVVM-1565C0?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SOLID-6A1B9A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/BLOC_%2F_CUBIT-7B1FA2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DEPENDENCY_INJECTION-00695C?style=for-the-badge" />
-
-<br/>
-
-**Integrations**
-
-<img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Dio-0175C2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Firestore-FFA000?style=for-the-badge&logo=firebase&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase_Auth-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" />
-<img src="https://img.shields.io/badge/Local_Notifications-455A64?style=for-the-badge" />
-
-</div>
-
----
-
-<div align="center">
-
-## 🚀 Featured Projects
-
 <table>
   <tr>
-    <td align="left" width="50%">
-      <h3>🎬 Movie App</h3>
-      Browse, search and watch trailers, with favourites, sign-in and profile editing. Dark and light mode.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cubit-7B1FA2?style=flat-square" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /><br/><br/>
-      <a href="https://github.com/OmarMo5-dev/Movie-App"><img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-    <td align="left" width="50%">
-      <h3>🧵 Tailor Shop Management</h3>
-      Customer records, body measurements, payment tracking with automatic balances, and an Arabic RTL interface.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cubit-7B1FA2?style=flat-square" />
-      <img src="https://img.shields.io/badge/Firestore-FFA000?style=flat-square&logo=firebase&logoColor=white" /><br/><br/>
-      <a href="https://github.com/OmarMo5-dev/tailor-shop-management-"><img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+    <td align="right" width="180"><b>Languages</b></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=dart,kotlin,java,cpp" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Mobile</b></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=flutter,android,androidstudio" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=firebase" /> <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=for-the-badge" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=git,github,bitbucket,vscode,postman" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Architecture</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/CLEAN_ARCHITECTURE-2E7D32?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/MVVM-1565C0?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/SOLID-6A1B9A?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/BLOC_%2F_CUBIT-7B1FA2?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/DEPENDENCY_INJECTION-00695C?style=for-the-badge" />
     </td>
   </tr>
   <tr>
-    <td align="left" width="50%">
-      <h3>🕌 Muddakir</h3>
-      Quran reading, morning and evening azkar, a digital tasbeeh, a daily wird tracker with reminders, and a Hijri calendar.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Clean_Architecture-2E7D32?style=flat-square" /><br/><br/>
-      <a href="https://github.com/OmarMo5-dev/mudakkir-site"><img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-    <td align="left" width="50%">
-      <h3>📱 Machinfy</h3>
-      An educational mobile app built during a Flutter training programme. Released on Google Play, with REST APIs and Firebase.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /><br/><br/>
-      <img src="https://img.shields.io/badge/Google_Play-Published-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
+    <td align="right"><b>Libraries</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Dio-0175C2?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Firestore-FFA000?style=for-the-badge&logo=firebase&logoColor=white" />
+      <img src="https://img.shields.io/badge/Firebase_Auth-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" />
+      <img src="https://img.shields.io/badge/Local_Notifications-455A64?style=for-the-badge" />
     </td>
   </tr>
 </table>
