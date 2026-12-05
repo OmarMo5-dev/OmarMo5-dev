@@ -18,21 +18,20 @@
 
 <div align="center">
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-</div>
+<img src="https://img.shields.io/badge/🎯_Focus-Flutter_Mobile_Apps-02569B?style=flat-square" />
+<img src="https://img.shields.io/badge/🏗️_Architecture-Clean_·_MVVM_·_SOLID-2E7D32?style=flat-square" />
+<img src="https://img.shields.io/badge/⚡_State-BLoC_%2F_Cubit-7B1FA2?style=flat-square" />
+<img src="https://img.shields.io/badge/🔥_Backend-Firebase_·_REST_APIs-FF6F00?style=flat-square" />
+<img src="https://img.shields.io/badge/🌍_Languages-Arabic_·_English-1565C0?style=flat-square" />
 
-Hi, I'm **Omar Mohammed**, a Flutter developer who builds mobile apps that are clean to read, easy to grow and pleasant to use. I'm in my 2nd year of **Computer & Systems Engineering** at **Al-Azhar University**, and I learn most by shipping projects.
+<br/><br/>
 
-| | |
-|:---|:---|
-| 🎯 **Focus** | Flutter mobile apps |
-| 🏗️ **Architecture** | Clean Architecture · MVVM · SOLID |
-| ⚡ **State management** | BLoC / Cubit |
-| 🔥 **Backend** | Firebase · REST APIs |
-| 🌍 **Languages** | Arabic & English |
+Hi, I'm **Omar Mohammed**, a Flutter developer who builds mobile apps that are clean to read, easy to grow and pleasant to use.<br/>
+I'm in my 2nd year of **Computer & Systems Engineering** at **Al-Azhar University**, and I learn most by shipping projects.
 
-<div align="center">
+<br/>
 
 > 💬 *"Code clean. Ship fast. Learn always."* 🚀
 
@@ -42,49 +41,32 @@ Hi, I'm **Omar Mohammed**, a Flutter developer who builds mobile apps that are c
 
 <div align="center">
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-**Languages & frameworks**
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=flutter" width="60" alt="Flutter"/><br/><b>Flutter</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=dart" width="60" alt="Dart"/><br/><b>Dart</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=firebase" width="60" alt="Firebase"/><br/><b>Firebase</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=java" width="60" alt="Java"/><br/><b>Java</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cpp" width="60" alt="C++"/><br/><b>C++</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=git" width="60" alt="Git"/><br/><b>Git</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=github" width="60" alt="GitHub"/><br/><b>GitHub</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vscode" width="60" alt="VS Code"/><br/><b>VS Code</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=androidstudio" width="60" alt="Android Studio"/><br/><b>Android Studio</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postman" width="60" alt="Postman"/><br/><b>Postman</b></td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,java,cpp" />
+<br/>
 
-**Backend & tools**
-
-<img src="https://skillicons.dev/icons?i=firebase,git,github,vscode,androidstudio,postman" />
-
-**Patterns**
-
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2E7D32?style=for-the-badge)
-![MVVM](https://img.shields.io/badge/MVVM-1565C0?style=for-the-badge)
-![SOLID](https://img.shields.io/badge/SOLID-6A1B9A?style=for-the-badge)
-![BLoC/Cubit](https://img.shields.io/badge/BLoC_%2F_Cubit-7B1FA2?style=for-the-badge)
-![Dependency Injection](https://img.shields.io/badge/Dependency_Injection-00695C?style=for-the-badge)
-
-</div>
-
----
-
-<div align="center">
-
-### 🚀 Featured Projects
-
-<!-- Add pinned repos here: copy a repo card block per project. -->
-
-</div>
-
----
-
-<div align="center">
-
-### 🎓 Education & Certifications
-
-| | Title | Platform | Date |
-|:---:|:---|:---:|:---:|
-| 🏛️ | B.A. in Computer & Systems Engineering, Al-Azhar University | University | 2023 – Present |
-| 📱 | Complete Flutter & Dart Development Course | Udemy | Mar 2025 |
-| 🏗️ | Master Flutter App Architectures: Practical and Modern | Online | Jul 2025 |
-| 🎓 | Flutter Diploma, 80 Hours | Machinfy | Oct 2025 |
-| 🌿 | Git & GitHub for Developers | Coursera | Feb 2026 |
+<img src="https://img.shields.io/badge/CLEAN_ARCHITECTURE-2E7D32?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MVVM-1565C0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SOLID-6A1B9A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BLOC_%2F_CUBIT-7B1FA2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DEPENDENCY_INJECTION-00695C?style=for-the-badge" />
 
 </div>
 
@@ -92,7 +74,48 @@ Hi, I'm **Omar Mohammed**, a Flutter developer who builds mobile apps that are c
 
 <div align="center">
 
-### 📬 Contact With Me
+## 🎓 Education & Certifications
+
+<table>
+  <tr>
+    <td align="left" width="560">
+      <h3>🏛️ B.A. in Computer & Systems Engineering</h3>
+      Al-Azhar University · <i>2023 – Present</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="left">
+      <h3>📱 Complete Flutter & Dart Development Course</h3>
+      Udemy · <i>Mar 2025</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="left">
+      <h3>🏗️ Master Flutter App Architectures: Practical and Modern</h3>
+      Online · <i>Jul 2025</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="left">
+      <h3>🎓 Flutter Diploma, 80 Hours</h3>
+      Machinfy · <i>Oct 2025</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="left">
+      <h3>🌿 Git & GitHub for Developers</h3>
+      Coursera · <i>Feb 2026</i>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## 📬 Contact With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-mohammed-5o)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar.mohammed.cv@gmail.com)
@@ -105,3 +128,5 @@ Hi, I'm **Omar Mohammed**, a Flutter developer who builds mobile apps that are c
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%"/>
 
 </div>
+
+<!-- Featured projects: add a repo card block here once the repo names are known. -->
