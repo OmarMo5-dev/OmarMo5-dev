@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Omar%20Mohammed&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Mobile%20Apps&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Omar%20Mohammed&fontSize=54&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Flutter%20Developer%20%7C%20Mobile%20Apps%20%7C%20Clean%20Architecture&descAlignY=58&descSize=19" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=13B9FD&center=true&vCenter=true&width=760&lines=Building+clean%2C+scalable+mobile+apps;Flutter+with+Clean+Architecture;BLoC+%2F+Cubit+and+Firebase;Code+clean.+Ship+fast.+Learn+always." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=900&color=13B9FD&center=true&vCenter=true&width=800&lines=Building+clean%2C+scalable+mobile+apps;Flutter+%2B+Clean+Architecture;BLoC+%2F+Cubit+%2B+Firebase;Code+clean.+Ship+fast.+Learn+always." alt="Typing animation" />
 </a>
 
 <br/>
@@ -14,18 +14,22 @@
 
 </div>
 
----
+<br/>
 
-## 👋 About Me
+<div align="center">
 
-Hi, I'm **Omar Mohammed**, a Flutter developer who likes building mobile apps that are clean to read, easy to grow and nice to use. I'm in my 2nd year of **Computer & Systems Engineering** at **Al-Azhar University**, and I learn most by building projects.
+### 👨‍💻 About Me
+
+</div>
+
+Hi, I'm **Omar Mohammed**, a Flutter developer who builds mobile apps that are clean to read, easy to grow and pleasant to use. I'm in my 2nd year of **Computer & Systems Engineering** at **Al-Azhar University**, and I learn most by shipping projects.
 
 | | |
 |:---|:---|
 | 🎯 **Focus** | Flutter mobile apps |
-| 🏗️ **Architecture** | Clean Architecture, MVVM, SOLID |
+| 🏗️ **Architecture** | Clean Architecture · MVVM · SOLID |
 | ⚡ **State management** | BLoC / Cubit |
-| 🔥 **Backend** | Firebase, REST APIs |
+| 🔥 **Backend** | Firebase · REST APIs |
 | 🌍 **Languages** | Arabic & English |
 
 <div align="center">
@@ -36,9 +40,9 @@ Hi, I'm **Omar Mohammed**, a Flutter developer who likes building mobile apps th
 
 ---
 
-## 🛠️ Tech Stack
-
 <div align="center">
+
+### 🛠️ Tech Stack
 
 **Languages & frameworks**
 
@@ -60,7 +64,19 @@ Hi, I'm **Omar Mohammed**, a Flutter developer who likes building mobile apps th
 
 ---
 
-## 🎓 Education & Certifications
+<div align="center">
+
+### 🚀 Featured Projects
+
+<!-- Add pinned repos here: copy a repo card block per project. -->
+
+</div>
+
+---
+
+<div align="center">
+
+### 🎓 Education & Certifications
 
 | | Title | Platform | Date |
 |:---:|:---|:---:|:---:|
@@ -70,23 +86,22 @@ Hi, I'm **Omar Mohammed**, a Flutter developer who likes building mobile apps th
 | 🎓 | Flutter Diploma, 80 Hours | Machinfy | Oct 2025 |
 | 🌿 | Git & GitHub for Developers | Coursera | Feb 2026 |
 
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-mohammed-5o)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OmarMohammed5)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar.mohammed.cv@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1bWVHEJvdp/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/omarmohamed52005?igsh=MWJscmxqNmV3cGR3Ng==)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/omar_moham44217)
-
 </div>
 
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+
+### 📬 Contact With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-mohammed-5o)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar.mohammed.cv@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/omar.mohammed5o)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1bWVHEJvdp/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/omar_moham44217)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%"/>
+
 </div>
